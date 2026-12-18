@@ -4,7 +4,7 @@ class Solution {
         for(int num : nums){
             pq.add(num);
             if(pq.size()>k){
-                pq.remove();
+                pq.poll();
             }
         }
         return pq.peek();
